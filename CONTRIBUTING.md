@@ -33,7 +33,7 @@ way to do it before you write it.
 
 You need `uv`. Then:
 
-    git clone https://github.com/Stiven-Gjekaj/OpenBook
+    git clone https://github.com/ZeroWarnings/OpenBook
     cd OpenBook
     uv sync
 

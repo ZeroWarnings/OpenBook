@@ -42,7 +42,7 @@ at nothing.
 ## Ask a question or report a fault
 
 - Look through the
-  [issues](https://github.com/Stiven-Gjekaj/OpenBook/issues) first.
+  [issues](https://github.com/ZeroWarnings/OpenBook/issues) first.
 - Open a bug report for a fault, or a feature request for something new.
 
 Say which commit you used, what you ran, and what happened. A short piece of a

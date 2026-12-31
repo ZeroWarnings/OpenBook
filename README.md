@@ -17,7 +17,7 @@ _Reads EPUB, separates narration from dialogue, writes one file for each volume_
 </p>
 
 <p align="center">
-  <a href="https://github.com/Stiven-Gjekaj/OpenBook/actions/workflows/ci.yml"><img src="https://github.com/Stiven-Gjekaj/OpenBook/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <a href="https://github.com/ZeroWarnings/OpenBook/actions/workflows/ci.yml"><img src="https://github.com/ZeroWarnings/OpenBook/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
   <img src="https://img.shields.io/badge/license-GPL--3.0-green?style=flat-square" alt="GPL-3.0 License"/>
 </p>
 
@@ -104,7 +104,7 @@ music. [TODO.md](TODO.md) holds every task, with the reason for each.
 You need [uv](https://docs.astral.sh/uv/).
 
 ```
-git clone https://github.com/Stiven-Gjekaj/OpenBook
+git clone https://github.com/ZeroWarnings/OpenBook
 cd OpenBook
 uv sync
 ```
