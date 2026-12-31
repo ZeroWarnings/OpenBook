@@ -41,8 +41,8 @@ chatterbox = ["chatterbox-tts>=0.1.7", "setuptools>=70,<81"]
 video = ["pillow>=10.0"]
 
 [project.urls]
-Homepage = "https://github.com/Stiven-Gjekaj/OpenBook"
-Issues = "https://github.com/Stiven-Gjekaj/OpenBook/issues"
+Homepage = "https://github.com/ZeroWarnings/OpenBook"
+Issues = "https://github.com/ZeroWarnings/OpenBook/issues"
 
 [project.scripts]
 openbook = "openbook.cli:main"
